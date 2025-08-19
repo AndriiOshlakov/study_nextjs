@@ -1,4 +1,4 @@
-import { Note } from "@/lib/api";
+import { Note } from "@/app/types/note";
 import css from "./NoteItem.module.css";
 import Link from "next/link";
 
